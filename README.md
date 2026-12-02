@@ -1,5 +1,7 @@
 # Compra Inteligente — Gestão de Abastecimento Familiar
 
+**App no ar:** https://mileniocgthiago-ctrl.github.io/compra-inteligente/
+
 App instalável (PWA) para planejar e controlar as compras da família: lista inteligente, orçamento em tempo real com alertas, essenciais protegidos, sugestões de ajuste, histórico de preços a partir das NFC-e e backup.
 
 ## Como rodar

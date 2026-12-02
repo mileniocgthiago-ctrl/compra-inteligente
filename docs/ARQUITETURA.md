@@ -29,6 +29,8 @@ Stores: `meta` (settings, dataVersion), `products`, `stores`, `purchases` (índi
 O service worker detecta versão nova e mostra "Atualizar". Os dados ficam no IndexedDB e o app pede `navigator.storage.persist()`.
 
 ## Publicação
+Endereço fixo: https://mileniocgthiago-ctrl.github.io/compra-inteligente/ (Pages com Source = GitHub Actions).
+
 `.github/workflows/deploy.yml`: a cada push na `main` roda `npm ci`, `npm test`, `npm run build` e publica `dist/` no GitHub Pages (mesmo endereço sempre). Teste falhando = não publica.
 
 ## Sincronização em nuvem (planejada)
